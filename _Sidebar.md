@@ -6,7 +6,7 @@
     * [整体框架]()
     * [构建引擎]()
         * [反解器]()
-
+        * [类型迭代器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%9E%8B%E8%BF%AD%E4%BB%A3%E5%99%A8)
 * [API Reference]()
 
 ## 版本详情
