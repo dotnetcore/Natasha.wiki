@@ -5,7 +5,7 @@
 * **项目架构**
     * [整体框架](https://github.com/dotnetcore/Natasha/wiki/%E6%95%B4%E4%BD%93%E6%A1%86%E6%9E%B6)
     * [构建引擎]()
-        * [反解器]()
+        * [反解器](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
         * [类型迭代器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%9E%8B%E8%BF%AD%E4%BB%A3%E5%99%A8)
 * [API Reference]()
 
