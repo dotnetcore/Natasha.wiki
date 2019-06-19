@@ -6,8 +6,8 @@
     * [整体框架](https://github.com/dotnetcore/Natasha/wiki/%E6%95%B4%E4%BD%93%E6%A1%86%E6%9E%B6)
     * [构建引擎](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%BC%95%E6%93%8E)
         * 编译模块
-           * [日志记录](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
-           * [编译基类](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
+           * [编译记录](https://github.com/dotnetcore/Natasha/wiki/%E5%BC%95%E6%93%8E%E6%97%A5%E5%BF%97)
+           * [编译基类]()
         * 脚本模块
            * [反解器](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
               * [类名反解](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%90%8D%E5%8F%8D%E8%A7%A3%E5%99%A8(ClassNameReverser))
