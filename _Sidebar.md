@@ -28,9 +28,9 @@
              * [合法可用名反解](https://github.com/dotnetcore/Natasha/wiki/%E5%90%88%E6%B3%95%E5%8F%AF%E7%94%A8%E5%90%8D%E5%8F%8D%E8%A7%A3(AvailableNameReverser))
           * [脚本模板](https://github.com/dotnetcore/Natasha/wiki/%E8%84%9A%E6%9C%AC%E6%A8%A1%E6%9D%BF)  
 
-             * [类模板](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%90%8D%E5%8F%8D%E8%A7%A3%E5%99%A8(ClassNameReverser))
-             * [方法模板](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%90%8D%E5%8F%8D%E8%A7%A3%E5%99%A8(ClassNameReverser))
-             * [一次性方法模板](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%90%8D%E5%8F%8D%E8%A7%A3%E5%99%A8(ClassNameReverser))
+             * [类模板](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E6%A8%A1%E6%9D%BF(ClassContentTemplate))
+             * [方法模板](https://github.com/dotnetcore/Natasha/wiki/%E6%96%B9%E6%B3%95%E6%A8%A1%E6%9D%BF(MethodTemplate))
+             * [一次性方法模板](https://github.com/dotnetcore/Natasha/wiki/%E4%B8%80%E6%AC%A1%E6%80%A7%E6%96%B9%E6%B3%95%E6%A8%A1%E6%9D%BF(OnceAccessTemplate))
         * [类型迭代器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%9E%8B%E8%BF%AD%E4%BB%A3%E5%99%A8)
 * [API Reference]()
 
