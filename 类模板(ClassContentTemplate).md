@@ -1,0 +1,1 @@
+类模板用于构建脚本类，ClassContentTemplate是类模板的最后一关，任何继承ClassContentTemplate的子类均可以构建一个完整的类框架。Natasha中的模板使用了链式调用，需要被封装成Builder才能使用, 代码可以从项目源码中，*Builder.cs文件中查找。模板作为引擎的一部分，只有在有特殊需求时才会用到，因此对于开发者来说，这并不是必须掌握的章节。
