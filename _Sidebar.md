@@ -34,7 +34,7 @@
 * [Ask a question](https://github.com/dotnetcore/Natasha/issues/new)
 * [Submit an issue](https://github.com/dotnetcore/Natasha/issues/new)
 * [Open a pull request](https://github.com/dotnetcore/Natasha/compare)
-
+* [Talking Online](https://gitter.im/dotnetcore/Natasha)
 ## 更新详情
 
 * [2019](https://github.com/dotnetcore/Natasha/wiki/Update2019)
