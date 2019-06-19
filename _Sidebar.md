@@ -5,12 +5,16 @@
 * **项目架构**
     * [整体框架](https://github.com/dotnetcore/Natasha/wiki/%E6%95%B4%E4%BD%93%E6%A1%86%E6%9E%B6)
     * [构建引擎](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%BC%95%E6%93%8E)
-        * [反解器](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
-           * [类名反解](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%90%8D%E5%8F%8D%E8%A7%A3%E5%99%A8(ClassNameReverser))
-           * [访问级别反解](https://github.com/dotnetcore/Natasha/wiki/%E8%AE%BF%E9%97%AE%E7%BA%A7%E5%88%AB%E5%8F%8D%E8%A7%A3(AccessReverser))
-           * [修饰符反解](https://github.com/dotnetcore/Natasha/wiki/%E7%89%B9%E6%AE%8A%E4%BF%AE%E9%A5%B0%E7%AC%A6%E5%8F%8D%E8%A7%A3(ModifierReverser))
-           * [声明反解](https://github.com/dotnetcore/Natasha/wiki/%E5%A3%B0%E6%98%8E%E5%8F%8D%E8%A7%A3%E5%99%A8-(DeclarationReverser))
-           * [合法可用名反解](https://github.com/dotnetcore/Natasha/wiki/%E5%90%88%E6%B3%95%E5%8F%AF%E7%94%A8%E5%90%8D%E5%8F%8D%E8%A7%A3(AvailableNameReverser))
+        * 编译模块
+           * [日志记录](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
+           * [编译基类](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
+        * 脚本模块
+           * [反解器](https://github.com/dotnetcore/Natasha/wiki/%E5%8F%8D%E8%A7%A3%E5%99%A8)
+              * [类名反解](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%90%8D%E5%8F%8D%E8%A7%A3%E5%99%A8(ClassNameReverser))
+              * [访问级别反解](https://github.com/dotnetcore/Natasha/wiki/%E8%AE%BF%E9%97%AE%E7%BA%A7%E5%88%AB%E5%8F%8D%E8%A7%A3(AccessReverser))
+              * [修饰符反解](https://github.com/dotnetcore/Natasha/wiki/%E7%89%B9%E6%AE%8A%E4%BF%AE%E9%A5%B0%E7%AC%A6%E5%8F%8D%E8%A7%A3(ModifierReverser))
+              * [声明反解](https://github.com/dotnetcore/Natasha/wiki/%E5%A3%B0%E6%98%8E%E5%8F%8D%E8%A7%A3%E5%99%A8-(DeclarationReverser))
+              * [合法可用名反解](https://github.com/dotnetcore/Natasha/wiki/%E5%90%88%E6%B3%95%E5%8F%AF%E7%94%A8%E5%90%8D%E5%8F%8D%E8%A7%A3(AvailableNameReverser))
 
         * [类型迭代器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%9E%8B%E8%BF%AD%E4%BB%A3%E5%99%A8)
 * [API Reference]()
