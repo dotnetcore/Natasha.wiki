@@ -1,0 +1,1 @@
+是方法和类编译器的静态版，方便大伙使用。案例就不多说了，[UT测试](https://github.com/dotnetcore/Natasha/blob/master/NatashaUT/DynamicClassTest.cs#L41-L77)
