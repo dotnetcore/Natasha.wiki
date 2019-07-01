@@ -36,7 +36,18 @@
     * [编译API](https://github.com/dotnetcore/Natasha/wiki/%E7%BC%96%E8%AF%91API)
       * [方法编译器](https://github.com/dotnetcore/Natasha/wiki/%E6%96%B9%E6%B3%95%E7%BC%96%E8%AF%91%E5%99%A8(MethodComplier))
       * [类编译器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E7%BC%96%E8%AF%91%E5%99%A8(ClassComplier))
-      * [运行时编译器](https://github.com/dotnetcore/Natasha/wiki/%E8%BF%90%E8%A1%8C%E6%97%B6%E7%BC%96%E8%AF%91%E5%99%A8(RuntimeComplier))
+      * [运行时编译器](https://github.com/dotnetcore/Natasha/wiki/%E8%BF%90%E8%A1%8C%E6%97%B6%E7%BC%96%E8%AF%91%E5%99%A8(RuntimeComplier))  
+
+    * [操作类](https://github.com/dotnetcore/Natasha/wiki/%E7%BC%96%E8%AF%91API)
+      * [一次性方法]()
+      * [残暴委托]() 
+      * [伪造方法]()
+      * [接口抽象]()  
+      * [完整类型]() 
+      * [动态调用]() 
+      * [深度克隆]() 
+      * [实体快照]()  
+
 ## 版本详情
 
    v0.7.2.2
