@@ -33,10 +33,10 @@
             * [一次性方法模板](https://github.com/dotnetcore/Natasha/wiki/%E4%B8%80%E6%AC%A1%E6%80%A7%E6%96%B9%E6%B3%95%E6%A8%A1%E6%9D%BF(OnceAccessTemplate))
         * [类型迭代器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E5%9E%8B%E8%BF%AD%E4%BB%A3%E5%99%A8)
 * [API Reference]()
-    * [编译API](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%BC%95%E6%93%8E)
-      * [方法编译器](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%BC%95%E6%93%8E)
-      * [类编译器](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%BC%95%E6%93%8E)
-      * [运行时编译器](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%BC%95%E6%93%8E)
+    * [编译API](https://github.com/dotnetcore/Natasha/wiki/%E7%BC%96%E8%AF%91API)
+      * [方法编译器](https://github.com/dotnetcore/Natasha/wiki/%E6%96%B9%E6%B3%95%E7%BC%96%E8%AF%91%E5%99%A8(MethodComplier))
+      * [类编译器](https://github.com/dotnetcore/Natasha/wiki/%E7%B1%BB%E7%BC%96%E8%AF%91%E5%99%A8(ClassComplier))
+      * [运行时编译器](https://github.com/dotnetcore/Natasha/wiki/%E8%BF%90%E8%A1%8C%E6%97%B6%E7%BC%96%E8%AF%91%E5%99%A8(RuntimeComplier))
 ## 版本详情
 
    v0.7.2.2
