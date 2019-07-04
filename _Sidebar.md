@@ -39,18 +39,18 @@
       * [运行时编译器](https://github.com/dotnetcore/Natasha/wiki/%E8%BF%90%E8%A1%8C%E6%97%B6%E7%BC%96%E8%AF%91%E5%99%A8(RuntimeComplier))  
 
     * [操作类](https://github.com/dotnetcore/Natasha/wiki/%E7%BC%96%E8%AF%91API)
-      * [一次性方法]()
-      * [残暴委托]() 
-      * [伪造方法]()
-      * [接口抽象]()  
-      * [完整类型]() 
+      * [一次性方法](https://github.com/dotnetcore/Natasha/wiki/%E4%B8%80%E6%AC%A1%E6%80%A7%E6%96%B9%E6%B3%95(FastMethodOperator))
+      * [伪造方法](https://github.com/dotnetcore/Natasha/wiki/%E4%BC%AA%E9%80%A0%E6%96%B9%E6%B3%95(FakeMethodOperator))
+      * [残暴委托](https://github.com/dotnetcore/Natasha/wiki/%E6%AE%8B%E6%9A%B4%E5%A7%94%E6%89%98(DelegateOperator)) 
+      * [接口抽象](https://github.com/dotnetcore/Natasha/wiki/%E6%8E%A5%E5%8F%A3%E6%8A%BD%E8%B1%A1(OopOperator))  
+      * [完整类型](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%AE%8C%E6%95%B4%E7%B1%BB(ClassBuilder)) 
       * [动态调用]() 
-      * [深度克隆]() 
-      * [实体快照]()  
+      * [深度克隆](https://github.com/dotnetcore/Natasha/wiki/%E6%B7%B1%E5%BA%A6%E5%85%8B%E9%9A%86(CloneOperator)) 
+      * [实体快照](https://github.com/dotnetcore/Natasha/wiki/%E5%AE%9E%E4%BD%93%E5%BF%AB%E7%85%A7(SnapshotOperator))  
 
 ## 版本详情
 
-   v0.7.2.2
+   v0.7.2.6
 
 ## 联系方式
 
