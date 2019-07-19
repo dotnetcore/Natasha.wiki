@@ -46,13 +46,12 @@
       * [残暴委托](https://github.com/dotnetcore/Natasha/wiki/%E6%AE%8B%E6%9A%B4%E5%A7%94%E6%89%98(DelegateOperator)) 
       * [接口抽象](https://github.com/dotnetcore/Natasha/wiki/%E6%8E%A5%E5%8F%A3%E6%8A%BD%E8%B1%A1(OopOperator))  
       * [完整类型](https://github.com/dotnetcore/Natasha/wiki/%E6%9E%84%E5%BB%BA%E5%AE%8C%E6%95%B4%E7%B1%BB(ClassBuilder)) 
-      * [动态调用]() 
       * [深度克隆](https://github.com/dotnetcore/Natasha/wiki/%E6%B7%B1%E5%BA%A6%E5%85%8B%E9%9A%86(CloneOperator)) 
       * [实体快照](https://github.com/dotnetcore/Natasha/wiki/%E5%AE%9E%E4%BD%93%E5%BF%AB%E7%85%A7(SnapshotOperator))  
 
 ## 版本详情
 
-   v0.7.2.6
+   v0.7.5.1
 
 ## 联系方式
 
