@@ -35,4 +35,4 @@
 //The method Script:
 //           public static void TestMethod(){Console.WriteLine("Hello World!");}
 ```  
-当它变成静态类的时候，你就可以毫无估计的拿出来用了。
+当它变成静态类的时候，你就可以毫无顾及的拿出来用了。
