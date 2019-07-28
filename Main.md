@@ -1,4 +1,4 @@
-# 基于roslyn的高性能动态编译库Natasha  
+# 基于Roslyn的高性能动态编译库Natasha  
 
 <br/>
 
@@ -65,8 +65,8 @@
 
 ## 三、狙击暴君  
 
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;roslyn到如今已经耳熟能详了，编译被当作成服务对外开放，让不少开发者从中受益，但由于文档不全，实例不充分，从开始一直到2018年期间，对于懒癌开发者来说，基于Roslyn开发都是一件痛苦的事情(例如一些必备操作文档，在2019年今年5月份才提上日程)。
-Natasha使用roslyn做为编译引擎，不仅仅在动态构建上进行了人性化升级，还在功能上进行了简化。
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Roslyn到如今已经耳熟能详了，编译被当作成服务对外开放，让不少开发者从中受益，但由于文档不全，实例不充分，从开始一直到2018年期间，对于懒癌开发者来说，基于Roslyn开发都是一件痛苦的事情(例如一些必备操作文档，在2019年今年5月份才提上日程)。
+Natasha使用Roslyn做为编译引擎，不仅仅在动态构建上进行了人性化升级，还在功能上进行了简化。
 您不仅可以使用Natasha轻松的构建类、结构体、方法、接口、抽象类，还可以轻松的继承类、重载方法、实现接口、抽象类。  
 
 <br/>
@@ -76,7 +76,33 @@ Natasha使用roslyn做为编译引擎，不仅仅在动态构建上进行了人�
 
 <br/>
 
- #### 下面简单的来看一下案例：  
+#### 使用Natasha你需要关注：
+
+- 在您的工程文件里添加这个节点：`<PreserveCompilationContext>true</PreserveCompilationContext>`  
+
+- 了解wiki中反解器的概念及使用。  
+
+- 想尽一切办法拼接字符串，目前符合CSharp7.3或以下C#版本的都行。  
+
+- 注意命名空间，自动补充命名空间目前尚未支持，需要您手动操作。  
+
+- 使用Natasha中的Operator来构建你的动态内容。  
+
+- 编译模式有区分：StreamComplier内存流编译/FileComplier文件流编译， 文件流编译的内容，可以被动态调用。当你想动态编译类B的时候使用类A，那类A就需要使用文件流编译，相当于dll动态加载到运行时。  
+
+
+
+<br/>
+
+## 四、性能  
+
+
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;这几年随着.NET架构引擎的不断升级，dynamic、emit执行性能已经得到了大幅度提升，roslyn也不例外，之前官方给过一些性能测试截图上显示是比emit快一点，个人的基准测试要等下一个benchmark版本，从耗时的角度来说roslyn <= emit 这一点是可以肯定的，所以大家根本不用关心性能问题。  
+
+
+<br/>
+
+ ## 五、使用案例：  
 
 - 实现抽象类与接口  
 
@@ -251,7 +277,7 @@ namespace HelloWorld{
 
 
 //根据脚本创建动态类
-//寻找第2个命名空间中的第一个类
+//寻找第二个命名空间中的第一个类
 Type type = RuntimeComplier.GetClassType(text, 1,2);
 Assert.Equal("TestIndex4", type.Name);
 
@@ -260,5 +286,38 @@ Assert.Equal("TestIndex4", type.Name);
 type = RuntimeComplier.GetStructType(text, 2, 2);
 Assert.Equal("TestStruct2", type.Name);
 
-```
+```   
 
+<br/>
+
+## 六、实战
+
+- 深度克隆：  Natasha中提供了类遍历器，结合多层动态编译，可以支持复杂数据结构的克隆操作。
+
+- [NCaller](https://github.com/night-moon-studio/NCaller)是Natasha的实战项目，采用动态原生操作+动态优化查找算法，可以对动/静态类初始化以及字段和属性的常规操作，耗时仅为原生的2.5倍以下。  
+
+
+<br/>
+
+## 七、调试： 
+ 
+    由于核心编译引擎为Roslyn，因此语法检查、词法检查、语义检查等都支持，这样可以很好的为开发者提供错误提示， Natasha为此增加日志模块(NScriptLog), 在编译流程中，捕获编译信息并记录，另需注意的是，Natash脚本的格式化操作与VS的格式化一样，所以需要开发者在构建脚本的时候就要多多注意换行的问题。
+    Natasha的编译日志共有3个种类：成功日志、错误日志、警告日志。  
+
+- #### 错误日志：
+
+   <img src="https://github.com/dotnetcore/Natasha/blob/master/Image/错误日志1.png" height="350" width="700" alt="Natasha架构"/>  
+
+- #### 警告日志：  
+
+  <img src="https://github.com/dotnetcore/Natasha/blob/master/Image/警告日志1.png" height="300" width="700" alt="Natasha架构"/>    
+
+- #### 成功日志：  
+
+  <img src="https://github.com/dotnetcore/Natasha/blob/master/Image/成功日志3.png" height="400" width="700" alt="Natasha架构"/>  
+
+<br/>
+
+## 八、寄语  
+
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;随着.NETCore的不断升级，Natasha还有很多新的特性在等待开发，希望各位多多支持。
