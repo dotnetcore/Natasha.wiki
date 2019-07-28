@@ -25,7 +25,7 @@
  //一个简单的例子
  var action = FakeMethodOperator.New
                 .UseMethod<TestB>("TestMethod")
-                .MethodContent($@"Console.WriteLine(""Hello World!"");")
+                .StaticMethodContent($@"Console.WriteLine(""Hello World!"");")
                 .Complie<Action>();  
 
 //The class script : 
