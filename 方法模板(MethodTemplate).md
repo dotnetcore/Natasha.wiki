@@ -1,1 +1,1 @@
-于类模板不一样的是，方法模板最底层为：MethodDelegateTemplate， 最后一层是为整个模板塔做了一个类型总结，每个方法类型都可以在运行时进行表达，比如 public void Show 对应的表达是：Action;   那么最后一层的职责就是为转换提供运行时委托： Action.
+与类模板不一样的是，方法模板最底层为：MethodDelegateTemplate， 最后一层是为整个模板塔做了一个类型总结，每个方法类型都可以在运行时进行表达，比如 public void Show 对应的表达是：Action;   那么最后一层的职责就是为转换提供运行时委托： Action.
