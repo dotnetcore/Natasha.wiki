@@ -1,3 +1,14 @@
+## v1.2.1.0  
+
+ - ##### 2019/08/06  
+
+    - 废弃RuntimeComplier 改用OopComplier，OopComplier带有异常捕获的功能，因此建议使用该方法。
+    - 增加Complier.LoadFile方法，在GetClassType/GetStructType.GetInterfaceType之前添加dll, 让编译脚本支持引用dll中的内容。
+
+
+<br/>  
+
+
 ## v1.2.0.0  
 
  - ##### 2019/08/05  
