@@ -1,5 +1,7 @@
 #### Welcome to the Natasha wiki!
 
+## 文档迁移：[这里更多](https://natasha.dotnetcore.xyz/)
+
 ## Getting Started
 
 * **项目简介**  
